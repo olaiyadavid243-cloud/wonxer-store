@@ -1,5 +1,5 @@
 const products = [
-  {id:1,name:"Everyday Sneakers",category:"Fashion",price:28500,image:"https://images.unsplash.com/photo-149 footwear?auto=format&fit=crop&w=800&q=85",tag:"EVERYDAY PICK"},
+  {id:1,name:"Everyday Sneakers",category:"Fashion",price:28500,image:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=85",tag:"EVERYDAY PICK"},
   {id:2,name:"Classic Wristwatch",category:"Accessories",price:18000,image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=85",tag:"TIMELESS"},
   {id:3,name:"Wireless Headphones",category:"Tech",price:32000,image:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=85",tag:"GOOD SOUND"},
   {id:4,name:"Everyday Backpack",category:"Accessories",price:22000,image:"https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=85",tag:"ON THE GO"},
