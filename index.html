@@ -3,65 +3,83 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>WONXER STORE | Shop smart</title>
+  <meta name="theme-color" content="#f8f8f5">
+  <meta name="description" content="Discover everyday essentials and good finds at WONXER STORE.">
+  <title>WONXER STORE — Good finds. Great style.</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="logo" href="#">WONXER<span>STORE</span></a>
-    <nav>
+  <div class="announcement">A LITTLE SOMETHING GOOD IS WAITING FOR YOU <span>✦</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="WONXER STORE home">WONXER<span>STORE.</span></a>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
       <a href="#home">Home</a>
       <a href="#shop">Shop</a>
-      <a href="#about">About</a>
+      <a href="#about">Our story</a>
     </nav>
-    <button class="cart-button" id="cartButton">Cart <span id="cartCount">0</span></button>
+    <div class="header-actions">
+      <button class="icon-button menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <button class="cart-button" id="cartButton" aria-label="Open shopping bag">Bag <span id="cartCount">0</span></button>
+    </div>
   </header>
 
   <main>
     <section class="hero" id="home">
       <div class="hero-copy">
-        <p class="eyebrow">WELCOME TO WONXER STORE</p>
-        <h1>Find your next<br><span>favourite thing.</span></h1>
-        <p class="hero-text">A fresh collection of everyday essentials, picked with you in mind.</p>
-        <a class="primary-button" href="#shop">Explore products</a>
+        <p class="eyebrow"><span class="eyebrow-line"></span> THE WONXER EDIT</p>
+        <h1>Good finds.<br><em>Great style.</em></h1>
+        <p class="hero-description">Discover thoughtful everyday picks made to bring a little more joy to your day.</p>
+        <a class="button button-dark" href="#shop">Explore the collection <span>↗</span></a>
+        <div class="hero-footnote"><span class="tiny-star">✳</span> YOUR NEXT FAVOURITE IS RIGHT HERE.</div>
       </div>
-      <div class="hero-art">
-        <div class="art-circle"></div>
-        <div class="art-card"><span>W</span><small>GOOD FINDS. GREAT STYLE.</small></div>
-        <p class="floating-note">YOUR STORE<br>YOUR STYLE.</p>
+      <div class="hero-visual" aria-label="A curated collection of everyday essentials">
+        <div class="hero-photo hero-photo-main"></div>
+        <div class="hero-photo hero-photo-small"></div>
+        <div class="hero-sticker"><span>THE</span><strong>GOOD<br>STUFF</strong><span>✳ WONXER ✳</span></div>
+        <div class="hero-caption">A FRESH TAKE ON EVERYDAY.</div>
       </div>
+    </section>
+
+    <section class="benefits" aria-label="Store highlights">
+      <div><span>✳</span> CURATED FINDS</div>
+      <div><span>◇</span> SIMPLE SHOPPING</div>
+      <div><span>♡</span> MADE FOR EVERYDAY</div>
     </section>
 
     <section class="shop-section" id="shop">
-      <div class="section-heading">
-        <div><p class="eyebrow">THE COLLECTION</p><h2>Shop our picks</h2></div>
-        <input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products">
+      <div class="section-topline"><p class="eyebrow">A FEW THINGS WE LOVE</p><span class="section-index">01 / THE COLLECTION</span></div>
+      <div class="shop-heading">
+        <div><h2>Meet your <em>new favourites.</em></h2><p class="section-description">A considered mix of useful, lovely and just-because.</p></div>
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search the collection" aria-label="Search products"><kbd>/</kbd></label>
       </div>
-      <div class="filters" id="filters">
-        <button class="filter active" data-category="All">All</button>
-        <button class="filter" data-category="Fashion">Fashion</button>
-        <button class="filter" data-category="Tech">Tech</button>
-        <button class="filter" data-category="Accessories">Accessories</button>
+      <div class="shop-toolbar">
+        <div class="filters" id="filters" aria-label="Filter products">
+          <button class="filter active" data-category="All">Everything <span>06</span></button>
+          <button class="filter" data-category="Fashion">Fashion</button>
+          <button class="filter" data-category="Tech">Tech</button>
+          <button class="filter" data-category="Accessories">Accessories</button>
+        </div>
+        <span class="results-count" id="resultsCount">06 FINDS</span>
       </div>
-      <div class="product-grid" id="productGrid"></div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
     </section>
 
-    <section class="about" id="about">
-      <p class="eyebrow">ABOUT WONXER</p>
-      <h2>Good products.<br><span>Simple shopping.</span></h2>
-      <p>WONXER STORE is your online shopping destination. This starter shop is a demo, so you can add your own products and details as you build.</p>
+    <section class="story-section" id="about">
+      <div class="story-mark">W.</div>
+      <div class="story-copy"><p class="eyebrow">A NOTE FROM WONXER</p><h2>Less scrolling.<br><em>More good stuff.</em></h2><p>WONXER STORE is a little corner for discovering everyday essentials and fresh finds. We're keeping things simple, useful and full of good energy.</p><a href="#shop" class="text-link">FIND YOUR FAVOURITE <span>↗</span></a></div>
+      <div class="story-side-note">GOOD THINGS<br>LIVE HERE <span>✳</span></div>
     </section>
   </main>
 
-  <footer><a class="logo" href="#">WONXER<span>STORE</span></a><p>© <span id="year"></span> WONXER STORE. Demo storefront.</p></footer>
+  <footer class="site-footer"><a class="brand" href="#home">WONXER<span>STORE.</span></a><p>GOOD FINDS. GREAT STYLE.</p><span>© <span id="year"></span> WONXER STORE</span></footer>
 
-  <div class="cart-panel" id="cartPanel" aria-live="polite">
-    <div class="cart-head"><h3>Your cart</h3><button id="closeCart" aria-label="Close cart">×</button></div>
-    <div id="cartItems"><p class="empty-cart">Your cart is empty.</p></div>
-    <div class="cart-total"><span>Total</span><strong id="cartTotal">₦0</strong></div>
-    <p class="cart-note">Demo only: checkout and real payments are not connected.</p>
-  </div>
-  <div class="overlay" id="overlay"></div>
+  <div class="drawer-backdrop" id="overlay"></div>
+  <aside class="cart-drawer" id="cartPanel" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">YOUR PICKS</p><h2>Your bag <span id="drawerCount">(0)</span></h2></div><button class="close-button" id="closeCart" aria-label="Close shopping bag">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="empty-cart"><span>✳</span><h3>Your bag is taking a nap.</h3><p>Add something lovely to get started.</p><button class="button button-dark" id="continueShopping">Explore products</button></div></div>
+    <div class="drawer-footer"><div class="cart-total"><span>Subtotal</span><strong id="cartTotal">₦0</strong></div><p class="cart-note">This is a demo storefront. Orders and payments are not connected yet.</p><button class="button button-dark checkout-button" id="checkoutButton">Checkout <span>↗</span></button></div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>
 </body>
 </html>
